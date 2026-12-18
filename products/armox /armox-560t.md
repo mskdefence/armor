@@ -545,6 +545,9 @@
     <li><a href="armox-440t.md">Armox 440T — характеристики та застосування</a>.</li>
     <li><a href="armox-500t.md">Armox 500T — характеристики та властивості</a>.</li>
     <li><a href="armox-520t.md">Armox 520T — характеристики та властивості</a>.</li>
+    <li><a href="armox-560t.md">Armox 560T — характеристики та властивості</a>.</li>
+    <li><a href="armox-600t.md">Armox 600T — характеристики та властивості</a>.</li>
+    <li><a href="armox-620t.md">Armox 620T — характеристики та властивості</a>.</li>
   </ul>
 
   <h2>FAQ — поширені запитання про Armox 560T</h2>
