@@ -89,16 +89,16 @@
 
   <p>Асортимент листових бронесталей Armox охоплює матеріали з різними механічними характеристиками, твердістю та технологічними властивостями.</p>
 
-  <ul>
-    <li><a href="armox-370t-class-1.md">Armox 370T Class 1</a>.</li>
-    <li><a href="armox-370t-class-2.md">Armox 370T Class 2</a>.</li>
-    <li>Armox 440T.</li>
-    <li>Armox 500T.</li>
-    <li>Armox 520T.</li>
-    <li>Armox 560T.</li>
-    <li>Armox 600T.</li>
-    <li>Armox 620T.</li>
-    <li>Armox Advance.</li>
+   <ul>
+    <li><a href="armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</li>
+    <li><a href="armox-370t-class-1.md">Armox 370T Class 1 — характеристики та застосування</a>.</li>
+    <li><a href="armox-370t-class-2.md">Armox 370T Class 2 — характеристики та властивості</a>.</li>
+    <li><a href="armox-440t.md">Armox 440T — характеристики та застосування</a>.</li>
+    <li><a href="armox-500t.md">Armox 500T — характеристики та властивості</a>.</li>
+    <li><a href="armox-520t.md">Armox 520T — характеристики та властивості</a>.</li>
+    <li><a href="armox-560t.md">Armox 560T — характеристики та властивості</a>.</li>
+    <li><a href="armox-600t.md">Armox 600T — характеристики та властивості</a>.</li>
+    <li><a href="armox-620t.md">Armox 620T — характеристики та властивості</a>.</li>
   </ul>
 
   <p>Armox 440T займає окреме місце у продуктовій лінійці завдяки поєднанню механічної міцності та ударної в'язкості.</p>
