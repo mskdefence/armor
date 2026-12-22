@@ -110,7 +110,7 @@
       </tr>
       <tr>
         <td>Miilux Protection 400T</td>
-        <td><a href="miilux-protection-400t.md">Характеристики та документація</a></td>
+        <td>Характеристики та документація</td>
       </tr>
       <tr>
         <td>Miilux Protection 450</td>
@@ -139,11 +139,11 @@
     <tbody>
       <tr>
         <td>Miilux Protection 280T</td>
-        <td><a href="miilux-protection-280t.md">Характеристики та документація</a></td>
+        <td>Характеристики та документація</td>
       </tr>
       <tr>
         <td>Miilux Protection 440T</td>
-        <td><a href="miilux-protection-440t.md">Характеристики та документація</a></td>
+        <td>Характеристики та документація</td>
       </tr>
       <tr>
         <td>Miilux Protection 500</td>
@@ -151,11 +151,11 @@
       </tr>
       <tr>
         <td>Miilux Protection 500T</td>
-        <td><a href="miilux-protection-500t.md">Характеристики та документація</a></td>
+        <td>Характеристики та документація</td>
       </tr>
       <tr>
         <td>Miilux Protection 600T</td>
-        <td><a href="miilux-protection-600t.md">Характеристики та документація</a></td>
+        <td>Характеристики та документація</td>
       </tr>
     </tbody>
   </table>
@@ -616,7 +616,7 @@
     </thead>
     <tbody>
       <tr>
-        <td><a href="en-1522.md">EN 1522</a></td>
+        <td><a href="../../standards/en-1522.md">EN 1522</a></td>
         <td>Вимоги та класифікація кулестійкості відповідних будівельних виробів</td>
       </tr>
       <tr>
@@ -624,11 +624,11 @@
         <td>Методи випробувань відповідних будівельних виробів на кулестійкість</td>
       </tr>
       <tr>
-        <td><a href="vpam.md">VPAM</a></td>
+        <td><a href="../../standards/vpam.md">VPAM</a></td>
         <td>Система технічних настанов щодо оцінювання захисних матеріалів та виробів</td>
       </tr>
       <tr>
-        <td><a href="stanag-4569.md">STANAG 4569</a></td>
+        <td><a href="../../standards/stanag-4569.md">STANAG 4569</a></td>
         <td>Рівні захисту людей усередині броньованих транспортних засобів</td>
       </tr>
     </tbody>
@@ -724,7 +724,7 @@
 
   <p>Матеріали різних виробників не слід вважати взаємозамінними лише на підставі подібності числових позначень.</p>
 
-  <p>Детальніше: <a href="armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</p>
+  <p>Детальніше: <a href="../armox/armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</p>
 
   <h2>Miilux Protection та Mars</h2>
 
@@ -769,7 +769,7 @@
 
   <p>Кожен виробник застосовує власні продуктові специфікації та вимоги до контролю якості.</p>
 
-  <p>Детальніше: <a href="mars-armor-steel.md">Бронесталь Mars — виробник, марки та характеристики</a>.</p>
+  <p>Детальніше: <a href="../mars/mars-armor-steel.md">Бронесталь Mars — виробник, марки та характеристики</a>.</p>
 
   <h2>Miilux Protection та інші міжнародні бренди бронесталей</h2>
 
@@ -963,32 +963,32 @@
   <h3>Марки Miilux Protection</h3>
 
   <ul>
-    <li><a href="miilux-protection-280t.md">Miilux Protection 280T</a>.</li>
+    <li>Miilux Protection 280T.</li>
     <li><a href="miilux-protection-380.md">Miilux Protection 380</a>.</li>
     <li><a href="miilux-protection-400.md">Miilux Protection 400</a>.</li>
-    <li><a href="miilux-protection-400t.md">Miilux Protection 400T</a>.</li>
-    <li><a href="miilux-protection-440t.md">Miilux Protection 440T</a>.</li>
+    <li>Miilux Protection 400T.</li>
+    <li>Miilux Protection 440T.</li>
     <li><a href="miilux-protection-450.md">Miilux Protection 450</a>.</li>
     <li><a href="miilux-protection-500.md">Miilux Protection 500</a>.</li>
-    <li><a href="miilux-protection-500t.md">Miilux Protection 500T</a>.</li>
+    <li>Miilux Protection 500T.</li>
     <li><a href="miilux-protection-600.md">Miilux Protection 600</a>.</li>
-    <li><a href="miilux-protection-600t.md">Miilux Protection 600T</a>.</li>
+    <li>Miilux Protection 600T.</li>
   </ul>
 
   <h3>Інші бренди бронесталей</h3>
 
   <ul>
-    <li><a href="mars-armor-steel.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
-    <li><a href="armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</li>
-    <li><a href="safe-500.md">Бронесталь Safe 500 — характеристики та властивості</a>.</li>
+    <li><a href="../mars/mars-armor-steel.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
+    <li><a href="../armox/armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</li>
+    <li><a href="../safe/safe-500.md">Бронесталь Safe 500 — характеристики та властивості</a>.</li>
   </ul>
 
   <h3>Міжнародні стандарти</h3>
 
   <ul>
-    <li><a href="en-1522.md">EN 1522 — європейський стандарт балістичного захисту</a>.</li>
-    <li><a href="vpam.md">VPAM — система стандартів балістичного захисту</a>.</li>
-    <li><a href="stanag-4569.md">STANAG 4569 — стандарт НАТО</a>.</li>
+    <li><a href="../../standards/en-1522.md">EN 1522 — європейський стандарт балістичного захисту</a>.</li>
+    <li><a href="../../standards/vpam.md">VPAM — система стандартів балістичного захисту</a>.</li>
+    <li><a href="../../standards/stanag-4569.md">STANAG 4569 — стандарт НАТО</a>.</li>
   </ul>
 
   <h2>FAQ — поширені запитання про Miilux Protection</h2>
