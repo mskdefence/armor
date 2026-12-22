@@ -58,7 +58,7 @@
       <tr><td>Swebor Armor 560</td><td>560</td><td><a href="swebor-armor-560.md">Swebor Armor 560</a></td></tr>
       <tr><td>Swebor Armor 600</td><td>600</td><td>Поточна стаття</td></tr>
       <tr><td>Swebor Armor 650</td><td>650</td><td><a href="swebor-armor-650.md">Swebor Armor 650</a></td></tr>
-      <tr><td>Swebor Armor Mn</td><td>Mn</td><td><a href="swebor-armor-mn.md">Swebor Armor Mn</a></td></tr>
+      <tr><td>Swebor Armor Mn</td><td>Mn</td><td>Swebor Armor Mn</td></tr>
     </tbody>
   </table>
 
@@ -522,7 +522,7 @@
     <li><a href="swebor-armor-550.md">Бронесталь Swebor Armor 550</a>.</li>
     <li><a href="swebor-armor-560.md">Бронесталь Swebor Armor 560</a>.</li>
     <li><a href="swebor-armor-650.md">Бронесталь Swebor Armor 650</a>.</li>
-    <li><a href="swebor-armor-mn.md">Бронесталь Swebor Armor Mn</a>.</li>
+    <li>Бронесталь Swebor Armor Mn.</li>
   </ul>
 
   <h3>Інші міжнародні бренди бронесталей</h3>
