@@ -67,14 +67,14 @@
       </tr>
     </thead>
     <tbody>
-      <tr><td>Ramor 300</td><td><a href="ramor-300.md">Характеристики Ramor 300</a></td></tr>
+      <tr><td>Ramor 300</td><td>Характеристики Ramor 300</td></tr>
       <tr><td>Ramor 400</td><td>Поточна стаття</td></tr>
       <tr><td>Ramor 450</td><td><a href="ramor-450.md">Характеристики Ramor 450</a></td></tr>
       <tr><td>Ramor 500</td><td><a href="ramor-500.md">Характеристики Ramor 500</a></td></tr>
       <tr><td>Ramor 550</td><td><a href="ramor-550.md">Характеристики Ramor 550</a></td></tr>
       <tr><td>Ramor 600</td><td><a href="ramor-600.md">Характеристики Ramor 600</a></td></tr>
-      <tr><td>Ramor SR500</td><td><a href="ramor-sr500.md">Характеристики Ramor SR500</a></td></tr>
-      <tr><td>Ramor 500W</td><td><a href="ramor-500w.md">Характеристики Ramor 500W</a></td></tr>
+      <tr><td>Ramor SR500</td><td>Характеристики Ramor SR500</td></tr>
+      <tr><td>Ramor 500W</td><td>Характеристики Ramor 500W</td></tr>
     </tbody>
   </table>
 
@@ -600,13 +600,13 @@
 
   <ul>
     <li><a href="ramor-armor-steel.md">Бронесталь Ramor — загальна інформація</a>.</li>
-    <li><a href="ramor-300.md">Бронесталь Ramor 300</a>.</li>
+    <li>Бронесталь Ramor 300.</li>
     <li><a href="ramor-450.md">Бронесталь Ramor 450</a>.</li>
     <li><a href="ramor-500.md">Бронесталь Ramor 500</a>.</li>
     <li><a href="ramor-550.md">Бронесталь Ramor 550</a>.</li>
     <li><a href="ramor-600.md">Бронесталь Ramor 600</a>.</li>
-    <li><a href="ramor-sr500.md">Бронесталь Ramor SR500</a>.</li>
-    <li><a href="ramor-500w.md">Бронесталь Ramor 500W</a>.</li>
+    <li>Бронесталь Ramor SR500.</li>
+    <li>Бронесталь Ramor 500W.</li>
   </ul>
 
   <h3>Інші міжнародні бренди бронесталей</h3>
@@ -705,3 +705,4 @@
   <p><em>Матеріал має інформаційний та освітній характер. Наведені характеристики базуються на архівній документації виробника. Актуальні гарантовані властивості, комерційну доступність та відповідність нормативним вимогам необхідно підтверджувати окремо.</em></p>
 
 </article>
+oading ramor-400.md…]()
