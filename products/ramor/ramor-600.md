@@ -64,14 +64,14 @@
       </tr>
     </thead>
     <tbody>
-      <tr><td>Ramor 300</td><td>Архівна документація</td><td><a href="ramor-300.md">Ramor 300</a></td></tr>
+      <tr><td>Ramor 300</td><td>Архівна документація</td><td>Ramor 300</td></tr>
       <tr><td>Ramor 400</td><td>Архівна документація</td><td><a href="ramor-400.md">Ramor 400</a></td></tr>
       <tr><td>Ramor 450</td><td>Актуальний каталог</td><td><a href="ramor-450.md">Ramor 450</a></td></tr>
       <tr><td>Ramor 500</td><td>Актуальний каталог</td><td><a href="ramor-500.md">Ramor 500</a></td></tr>
       <tr><td>Ramor 550</td><td>Актуальний каталог</td><td><a href="ramor-550.md">Ramor 550</a></td></tr>
       <tr><td>Ramor 600</td><td>Актуальний каталог</td><td>Поточна стаття</td></tr>
-      <tr><td>Ramor SR500</td><td>Спеціалізована марка</td><td><a href="ramor-sr500.md">Ramor SR500</a></td></tr>
-      <tr><td>Ramor 500W</td><td>Попередня специфікація</td><td><a href="ramor-500w.md">Ramor 500W</a></td></tr>
+      <tr><td>Ramor SR500</td><td>Спеціалізована марка</td><td>Ramor SR500</td></tr>
+      <tr><td>Ramor 500W</td><td>Попередня специфікація</td><td>Ramor 500W</td></tr>
     </tbody>
   </table>
 
@@ -609,13 +609,13 @@
 
   <ul>
     <li><a href="ramor-armor-steel.md">Бронесталь Ramor — загальна інформація</a>.</li>
-    <li><a href="ramor-300.md">Бронесталь Ramor 300</a>.</li>
+    <li>Бронесталь Ramor 300.</li>
     <li><a href="ramor-400.md">Бронесталь Ramor 400</a>.</li>
     <li><a href="ramor-450.md">Бронесталь Ramor 450</a>.</li>
     <li><a href="ramor-500.md">Бронесталь Ramor 500</a>.</li>
     <li><a href="ramor-550.md">Бронесталь Ramor 550</a>.</li>
-    <li><a href="ramor-sr500.md">Бронесталь Ramor SR500</a>.</li>
-    <li><a href="ramor-500w.md">Бронесталь Ramor 500W</a>.</li>
+    <li>Бронесталь Ramor SR500.</li>
+    <li>Бронесталь Ramor 500W.</li>
   </ul>
 
   <h3>Інші міжнародні бренди бронесталей</h3>
