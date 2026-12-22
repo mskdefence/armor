@@ -1,3 +1,4 @@
+
 <article>
 
   <h1>Бронесталь Armox® 500T: характеристики, властивості, застосування та постачання в Україні</h1>
@@ -420,7 +421,7 @@
   <ul>
     <li><a href="../mars/mars-500.md">Бронесталь Mars 500</a>.</li>
     <li><a href="../safe/safe-500.md">Бронесталь Safe 500</a>.</li>
-    <li><a href="../mars/mars-280-650.md">Бронесталь Mars — загальна інформація про бренд</a>.</li>
+    <li><a href="../mars/mars-armor-steel.md">Бронесталь Mars — загальна інформація про бренд</a>.</li>
   </ul>
 
   <h2>Різання, згинання та зварювання Armox 500T</h2>
@@ -639,7 +640,7 @@
     <li><a href="armox-370t-class-1.md">Armox 370T Class 1 — характеристики та застосування</a>.</li>
     <li><a href="armox-370t-class-2.md">Armox 370T Class 2 — характеристики та властивості</a>.</li>
     <li><a href="armox-440t.md">Armox 440T — характеристики та застосування</a>.</li>
-    <li><a href="../mars/mars-280-650.md">Бронесталь Mars — загальна інформація про бренд</a>.</li>
+    <li><a href="../mars/mars-armor-steel.md">Бронесталь Mars — загальна інформація про бренд</a>.</li>
     <li><a href="../mars/mars-500.md">Бронесталь Mars 500</a>.</li>
     <li><a href="../safe/safe-500.md">Бронесталь Safe 500</a>.</li>
     <li><a href="../../standards/en-1522.md">Європейський стандарт EN 1522</a>.</li>
