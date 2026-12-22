@@ -1,3 +1,4 @@
+
 <article>
 
   <h1>Бронесталь Protac 430: характеристики, твердість, механічні властивості, стандарти та застосування</h1>
@@ -544,7 +545,7 @@
   <h3>Інші міжнародні бренди бронесталей</h3>
 
   <ul>
-    <li><a href="../mars/mars-280-650.md">Бронесталь Mars</a>.</li>
+    <li><a href="../mars/mars-armor-steel.md">Бронесталь Mars</a>.</li>
     <li><a href="../armox/armox-armor-steel.md">Бронесталь Armox</a>.</li>
     <li><a href="../armstal/armstal-armor-steel.md">Бронесталь Armstal</a>.</li>
     <li><a href="../miilux-protection/miilux-protection.md">Бронесталь Miilux Protection</a>.</li>
