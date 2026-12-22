@@ -602,7 +602,7 @@
     <li><a href="armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</li>
     <li><a href="armox-370t-class-1.md">Armox 370T Class 1 — характеристики та застосування</a>.</li>
     <li><a href="armox-370t-class-2.md">Armox 370T Class 2 — характеристики та властивості</a>.</li>
-    <li><a href="../mars/mars-280-650.md">Бронесталь Mars — загальна інформація про бренд</a>.</li>
+    <li><a href="../mars/mars-armor-steel.md">Бронесталь Mars — загальна інформація про бренд</a>.</li>
     <li><a href="../safe/safe-500.md">Бронесталь Safe 500 — характеристики та застосування</a>.</li>
     <li><a href="../../standards/en-1522.md">Європейський стандарт EN 1522</a>.</li>
     <li><a href="../../standards/vpam.md">Система технічних настанов VPAM</a>.</li>
