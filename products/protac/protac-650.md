@@ -1,4 +1,3 @@
-
 <article>
 
   <h1>Бронесталь Protac 650: характеристики, твердість, механічні властивості, стандарти та застосування</h1>
@@ -353,27 +352,27 @@
         <td>Словенія</td>
       </tr>
       <tr>
-        <td><a href="mars-650.md">Mars 650</a></td>
+        <td><a href="../mars/mars-650.md">Mars 650</a></td>
         <td>Industeel, ArcelorMittal</td>
         <td>Франція</td>
       </tr>
       <tr>
-        <td><a href="armox-620t.md">Armox 620T</a></td>
+        <td><a href="../armox/armox-620t.md">Armox 620T</a></td>
         <td>SSAB</td>
         <td>Швеція</td>
       </tr>
       <tr>
-        <td><a href="armox-advance.md">Armox Advance</a></td>
+        <td><a href="../armox/armox-advance.md">Armox Advance</a></td>
         <td>SSAB</td>
         <td>Швеція</td>
       </tr>
       <tr>
-        <td><a href="armstal-600.md">Armstal 600</a></td>
+        <td><a href="../armstal/armstal-600.md">Armstal 600</a></td>
         <td>COGNOR HSJ</td>
         <td>Польща</td>
       </tr>
       <tr>
-        <td><a href="miilux-protection-600.md">Miilux Protection 600</a></td>
+        <td><a href="../miilux-protection/miilux-protection-600.md">Miilux Protection 600</a></td>
         <td>Miilux</td>
         <td>Фінляндія</td>
       </tr>
@@ -447,7 +446,7 @@
         <td>Документи контролю металопродукції</td>
       </tr>
       <tr>
-        <td><a href="stanag-4569.md">STANAG 4569</a></td>
+        <td><a href="../../standards/stanag-4569.md">STANAG 4569</a></td>
         <td>Рівні захисту людей усередині броньованих транспортних засобів</td>
       </tr>
       <tr>
@@ -455,15 +454,15 @@
         <td>Пов'язані нормативні процедури оцінювання захисту</td>
       </tr>
       <tr>
-        <td><a href="vpam.md">VPAM</a></td>
+        <td><a href="../../standards/vpam.md">VPAM</a></td>
         <td>Настанови щодо випробувань захисних матеріалів та виробів</td>
       </tr>
       <tr>
-        <td><a href="en-1522.md">EN 1522</a></td>
+        <td><a href="../../standards/en-1522.md">EN 1522</a></td>
         <td>Вимоги та класифікація кулестійкості відповідних будівельних виробів</td>
       </tr>
       <tr>
-        <td><a href="en-1523.md">EN 1523</a></td>
+        <td><a href="../../standards/en-1523.md">EN 1523</a></td>
         <td>Метод випробування відповідних будівельних виробів на кулестійкість</td>
       </tr>
     </tbody>
@@ -613,21 +612,21 @@
   <h3>Інші міжнародні марки бронесталей</h3>
 
   <ul>
-    <li><a href="mars-650.md">Бронесталь Mars 650</a>.</li>
-    <li><a href="mars-600.md">Бронесталь Mars 600</a>.</li>
-    <li><a href="armox-620t.md">Бронесталь Armox 620T</a>.</li>
-    <li><a href="armox-advance.md">Бронесталь Armox Advance</a>.</li>
-    <li><a href="armstal-600.md">Бронесталь Armstal 600</a>.</li>
-    <li><a href="miilux-protection-600.md">Бронесталь Miilux Protection 600</a>.</li>
+    <li><a href="../mars/mars-650.md">Бронесталь Mars 650</a>.</li>
+    <li><a href="../mars/mars-600.md">Бронесталь Mars 600</a>.</li>
+    <li><a href="../armox/armox-620t.md">Бронесталь Armox 620T</a>.</li>
+    <li><a href="../armox/armox-advance.md">Бронесталь Armox Advance</a>.</li>
+    <li><a href="../armstal/armstal-600.md">Бронесталь Armstal 600</a>.</li>
+    <li><a href="../miilux-protection/miilux-protection-600.md">Бронесталь Miilux Protection 600</a>.</li>
   </ul>
 
   <h3>Міжнародні стандарти</h3>
 
   <ul>
-    <li><a href="stanag-4569.md">STANAG 4569 — стандарт НАТО</a>.</li>
-    <li><a href="vpam.md">VPAM — система настанов щодо випробувань захисних матеріалів</a>.</li>
-    <li><a href="en-1522.md">EN 1522 — вимоги та класифікація кулестійкості</a>.</li>
-    <li><a href="en-1523.md">EN 1523 — методика випробувань на кулестійкість</a>.</li>
+    <li><a href="../../standards/stanag-4569.md">STANAG 4569 — стандарт НАТО</a>.</li>
+    <li><a href="../../standards/vpam.md">VPAM — система настанов щодо випробувань захисних матеріалів</a>.</li>
+    <li><a href="../../standards/en-1522.md">EN 1522 — вимоги та класифікація кулестійкості</a>.</li>
+    <li><a href="../../standards/en-1523.md">EN 1523 — методика випробувань на кулестійкість</a>.</li>
   </ul>
 
   <h2>FAQ — поширені запитання про бронесталь Protac 650</h2>
