@@ -587,7 +587,7 @@
     <li><a href="../mars/mars-550.md">Бронесталь Mars 550</a>.</li>
     <li><a href="../armox/armox-560t.md">Бронесталь Armox 560T</a>.</li>
     <li><a href="../armstal/armstal-550.md">Бронесталь Armstal 550</a>.</li>
-    <li><a href="../mars/mars-280-650.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
+    <li><a href="../mars/mars-armor-steel.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
     <li><a href="../armox/armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</li>
     <li><a href="../miilux-protection/miilux-protection.md">Бронесталь Miilux Protection</a>.</li>
   </ul>
