@@ -1,4 +1,3 @@
-
 <article>
 
   <h1>Бронесталь Armstal: виробник, марки, характеристики, стандарти та застосування в Україні</h1>
@@ -419,17 +418,17 @@
         <td>Польща</td>
       </tr>
       <tr>
-        <td><a href="mars-armor-steel.md">Mars</a></td>
+        <td><a href="../mars/mars-280-650.md">Mars</a></td>
         <td>Industeel, ArcelorMittal</td>
         <td>Франція</td>
       </tr>
       <tr>
-        <td><a href="safe-500.md">Safe</a></td>
+        <td><a href="../safe/safe-500.md">Safe</a></td>
         <td>Industeel, ArcelorMittal</td>
         <td>Франція</td>
       </tr>
       <tr>
-        <td><a href="armox-armor-steel.md">Armox</a></td>
+        <td><a href="../armox/armox-armor-steel.md">Armox</a></td>
         <td>SSAB</td>
         <td>Швеція</td>
       </tr>
@@ -439,7 +438,7 @@
         <td>Фінляндія</td>
       </tr>
       <tr>
-        <td><a href="miilux-protection.md">Miilux Protection</a></td>
+        <td><a href="../miilux-protection/miilux-protection.md">Miilux Protection</a></td>
         <td>Miilux Oy</td>
         <td>Фінляндія</td>
       </tr>
@@ -508,7 +507,7 @@
 
   <p>MSK DEFENCE рекомендує бронесталі Mars виробництва Industeel, ArcelorMittal, про що зазначено на офіційній продуктовій сторінці компанії, присвяченій ARMSTAL.</p>
 
-  <p>Детальніше про французьку лінійку бронесталей: <a href="mars-armor-steel.md">Бронесталь Mars — виробник, марки та характеристики</a>.</p>
+  <p>Детальніше про французьку лінійку бронесталей: <a href="../mars/mars-280-650.md">Бронесталь Mars — виробник, марки та характеристики</a>.</p>
 
   <h2>Різання, згинання та зварювання бронесталей Armstal</h2>
 
@@ -577,7 +576,7 @@
         <td>Американська специфікація високотвердої броньової сталі</td>
       </tr>
       <tr>
-        <td><a href="en-1522.md">EN 1522</a></td>
+        <td><a href="../../standards/en-1522.md">EN 1522</a></td>
         <td>Вимоги та класифікація кулестійкості відповідних будівельних виробів</td>
       </tr>
       <tr>
@@ -585,11 +584,11 @@
         <td>Методи випробування відповідних будівельних виробів на кулестійкість</td>
       </tr>
       <tr>
-        <td><a href="vpam.md">VPAM</a></td>
+        <td><a href="../../standards/vpam.md">VPAM</a></td>
         <td>Система настанов щодо оцінювання захисних матеріалів та виробів</td>
       </tr>
       <tr>
-        <td><a href="stanag-4569.md">STANAG 4569</a></td>
+        <td><a href="../../standards/stanag-4569.md">STANAG 4569</a></td>
         <td>Стандарт НАТО щодо рівнів захисту людей усередині броньованих транспортних засобів</td>
       </tr>
     </tbody>
@@ -754,18 +753,18 @@
   <h3>Інші міжнародні бренди бронесталей</h3>
 
   <ul>
-    <li><a href="mars-armor-steel.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
-    <li><a href="armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</li>
-    <li><a href="miilux-protection.md">Бронесталь Miilux Protection — виробник, марки та характеристики</a>.</li>
-    <li><a href="safe-500.md">Бронесталь Safe 500</a>.</li>
+    <li><a href="../mars/mars-280-650.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
+    <li><a href="../armox/armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</li>
+    <li><a href="../miilux-protection/miilux-protection.md">Бронесталь Miilux Protection — виробник, марки та характеристики</a>.</li>
+    <li><a href="../safe/safe-500.md">Бронесталь Safe 500</a>.</li>
   </ul>
 
   <h3>Міжнародні стандарти балістичного захисту</h3>
 
   <ul>
-    <li><a href="en-1522.md">EN 1522 — європейський стандарт балістичного захисту</a>.</li>
-    <li><a href="vpam.md">VPAM — система стандартів балістичного захисту</a>.</li>
-    <li><a href="stanag-4569.md">STANAG 4569 — стандарт НАТО</a>.</li>
+    <li><a href="../../standards/en-1522.md">EN 1522 — європейський стандарт балістичного захисту</a>.</li>
+    <li><a href="../../standards/vpam.md">VPAM — система стандартів балістичного захисту</a>.</li>
+    <li><a href="../../standards/stanag-4569.md">STANAG 4569 — стандарт НАТО</a>.</li>
   </ul>
 
   <h2>FAQ — поширені запитання про бронесталь Armstal</h2>
