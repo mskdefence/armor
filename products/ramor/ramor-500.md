@@ -63,14 +63,14 @@
       </tr>
     </thead>
     <tbody>
-      <tr><td>Ramor 300</td><td>Архівна документація</td><td><a href="ramor-300.md">Характеристики Ramor 300</a></td></tr>
+      <tr><td>Ramor 300</td><td>Архівна документація</td><td>Характеристики Ramor 300</td></tr>
       <tr><td>Ramor 400</td><td>Архівна документація</td><td><a href="ramor-400.md">Характеристики Ramor 400</a></td></tr>
       <tr><td>Ramor 450</td><td>Актуальний каталог</td><td><a href="ramor-450.md">Характеристики Ramor 450</a></td></tr>
       <tr><td>Ramor 500</td><td>Актуальний каталог</td><td>Поточна стаття</td></tr>
       <tr><td>Ramor 550</td><td>Актуальний каталог</td><td><a href="ramor-550.md">Характеристики Ramor 550</a></td></tr>
       <tr><td>Ramor 600</td><td>Актуальний каталог</td><td><a href="ramor-600.md">Характеристики Ramor 600</a></td></tr>
-      <tr><td>Ramor SR500</td><td>Спеціалізована марка</td><td><a href="ramor-sr500.md">Характеристики Ramor SR500</a></td></tr>
-      <tr><td>Ramor 500W</td><td>Продукт на стадії розробки</td><td><a href="ramor-500w.md">Характеристики Ramor 500W</a></td></tr>
+      <tr><td>Ramor SR500</td><td>Спеціалізована марка</td><td>Характеристики Ramor SR500</td></tr>
+      <tr><td>Ramor 500W</td><td>Продукт на стадії розробки</td><td>Характеристики Ramor 500W</td></tr>
     </tbody>
   </table>
 
@@ -375,7 +375,7 @@
 
   <p>Виробник позиціонує Ramor 500W як продукт на стадії розробки — Development Product.</p>
 
-  <p>Детальніше: <a href="ramor-500w.md">Бронесталь Ramor 500W</a>.</p>
+  <p>Детальніше: Бронесталь Ramor 500W.</p>
 
   <h2>Різання, згинання та зварювання Ramor 500</h2>
 
@@ -625,13 +625,13 @@
 
   <ul>
     <li><a href="ramor-armor-steel.md">Бронесталь Ramor — загальна інформація</a>.</li>
-    <li><a href="ramor-300.md">Бронесталь Ramor 300</a>.</li>
+    <li>Бронесталь Ramor 300.</li>
     <li><a href="ramor-400.md">Бронесталь Ramor 400</a>.</li>
     <li><a href="ramor-450.md">Бронесталь Ramor 450</a>.</li>
     <li><a href="ramor-550.md">Бронесталь Ramor 550</a>.</li>
     <li><a href="ramor-600.md">Бронесталь Ramor 600</a>.</li>
-    <li><a href="ramor-sr500.md">Бронесталь Ramor SR500</a>.</li>
-    <li><a href="ramor-500w.md">Бронесталь Ramor 500W</a>.</li>
+    <li>Бронесталь Ramor SR500.</li>
+    <li>Бронесталь Ramor 500W.</li>
   </ul>
 
   <h3>Інші міжнародні бренди бронесталей</h3>
