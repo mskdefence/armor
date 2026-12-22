@@ -1,5 +1,3 @@
-[protac-armor-steel.md](https://github.com/user-attachments/files/36699624/protac-armor-steel.md)
-
 <article>
 
   <h1>Бронесталь Protac: виробник, марки, характеристики, стандарти та застосування в Україні</h1>
