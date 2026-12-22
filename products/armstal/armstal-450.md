@@ -1,3 +1,4 @@
+
 <article>
 
   <h1>Бронесталь Armstal 450: характеристики, властивості, застосування та технічна документація</h1>
@@ -382,7 +383,7 @@
         <td>Польща</td>
       </tr>
       <tr>
-        <td><a href="../mars/mars-280-650.md">Mars</a></td>
+        <td><a href="../mars/mars-armor-steel.md">Mars</a></td>
         <td>Industeel, ArcelorMittal</td>
         <td>Франція</td>
       </tr>
@@ -606,7 +607,7 @@
   <h3>Інші міжнародні бренди бронесталей</h3>
 
   <ul>
-    <li><a href="../mars/mars-280-650.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
+    <li><a href="../mars/mars-armor-steel.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
     <li><a href="../armox/armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</li>
     <li><a href="../miilux-protection/miilux-protection.md">Бронесталь Miilux Protection — виробник, марки та характеристики</a>.</li>
     <li><a href="../miilux-protection/miilux-protection-450.md">Бронесталь Miilux Protection 450</a>.</li>
