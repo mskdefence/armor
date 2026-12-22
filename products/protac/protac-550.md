@@ -340,17 +340,17 @@
         <td>Словенія</td>
       </tr>
       <tr>
-        <td><a href="mars-550.md">Mars 550</a></td>
+        <td><a href="../mars/mars-550.md">Mars 550</a></td>
         <td>Industeel, ArcelorMittal</td>
         <td>Франція</td>
       </tr>
       <tr>
-        <td><a href="armox-560t.md">Armox 560T</a></td>
+        <td><a href="../armox/armox-560t.md">Armox 560T</a></td>
         <td>SSAB</td>
         <td>Швеція</td>
       </tr>
       <tr>
-        <td><a href="armstal-550.md">Armstal 550</a></td>
+        <td><a href="../armstal/armstal-550.md">Armstal 550</a></td>
         <td>COGNOR HSJ</td>
         <td>Польща</td>
       </tr>
@@ -420,7 +420,7 @@
         <td>Документи контролю металопродукції</td>
       </tr>
       <tr>
-        <td><a href="stanag-4569.md">STANAG 4569</a></td>
+        <td><a href="../../standards/stanag-4569.md">STANAG 4569</a></td>
         <td>Рівні захисту людей усередині броньованих транспортних засобів</td>
       </tr>
       <tr>
@@ -428,15 +428,15 @@
         <td>Пов'язані нормативні процедури оцінювання захисту</td>
       </tr>
       <tr>
-        <td><a href="vpam.md">VPAM</a></td>
+        <td><a href="../../standards/vpam.md">VPAM</a></td>
         <td>Настанови щодо випробувань захисних матеріалів та виробів</td>
       </tr>
       <tr>
-        <td><a href="en-1522.md">EN 1522</a></td>
+        <td><a href="../../standards/en-1522.md">EN 1522</a></td>
         <td>Вимоги та класифікація кулестійкості відповідних будівельних виробів</td>
       </tr>
       <tr>
-        <td><a href="en-1523.md">EN 1523</a></td>
+        <td><a href="../../standards/en-1523.md">EN 1523</a></td>
         <td>Метод випробування відповідних будівельних виробів на кулестійкість</td>
       </tr>
     </tbody>
@@ -584,21 +584,21 @@
   <h3>Інші міжнародні марки бронесталей</h3>
 
   <ul>
-    <li><a href="mars-550.md">Бронесталь Mars 550</a>.</li>
-    <li><a href="armox-560t.md">Бронесталь Armox 560T</a>.</li>
-    <li><a href="armstal-550.md">Бронесталь Armstal 550</a>.</li>
-    <li><a href="mars-armor-steel.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
-    <li><a href="armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</li>
-    <li><a href="miilux-protection.md">Бронесталь Miilux Protection</a>.</li>
+    <li><a href="../mars/mars-550.md">Бронесталь Mars 550</a>.</li>
+    <li><a href="../armox/armox-560t.md">Бронесталь Armox 560T</a>.</li>
+    <li><a href="../armstal/armstal-550.md">Бронесталь Armstal 550</a>.</li>
+    <li><a href="../mars/mars-280-650.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
+    <li><a href="../armox/armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</li>
+    <li><a href="../miilux-protection/miilux-protection.md">Бронесталь Miilux Protection</a>.</li>
   </ul>
 
   <h3>Міжнародні стандарти</h3>
 
   <ul>
-    <li><a href="stanag-4569.md">STANAG 4569 — стандарт НАТО</a>.</li>
-    <li><a href="vpam.md">VPAM — система настанов щодо випробувань захисних матеріалів</a>.</li>
-    <li><a href="en-1522.md">EN 1522 — вимоги та класифікація кулестійкості</a>.</li>
-    <li><a href="en-1523.md">EN 1523 — методика випробувань на кулестійкість</a>.</li>
+    <li><a href="../../standards/stanag-4569.md">STANAG 4569 — стандарт НАТО</a>.</li>
+    <li><a href="../../standards/vpam.md">VPAM — система настанов щодо випробувань захисних матеріалів</a>.</li>
+    <li><a href="../../standards/en-1522.md">EN 1522 — вимоги та класифікація кулестійкості</a>.</li>
+    <li><a href="../../standards/en-1523.md">EN 1523 — методика випробувань на кулестійкість</a>.</li>
   </ul>
 
   <h2>FAQ — поширені запитання про бронесталь Protac 550</h2>
