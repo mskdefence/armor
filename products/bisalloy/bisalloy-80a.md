@@ -1,3 +1,4 @@
+
 <article>
 
   <h1>Бронесталь Bisalloy Armour 80A: характеристики, твердість, механічні властивості та застосування</h1>
@@ -505,7 +506,7 @@
   <h3>Інші міжнародні бренди бронесталей</h3>
 
   <ul>
-    <li><a href="../mars/mars-armor-steel.md">Бронесталь Mars</a>.</li>
+    <li><a href="../mars/mars-280-650.md">Бронесталь Mars</a>.</li>
     <li><a href="../armox/armox-armor-steel.md">Бронесталь Armox</a>.</li>
     <li><a href="../miilux-protection/miilux-protection.md">Бронесталь Miilux Protection</a>.</li>
     <li><a href="../armstal/armstal-armor-steel.md">Бронесталь Armstal</a>.</li>
