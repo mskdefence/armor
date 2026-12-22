@@ -1,3 +1,4 @@
+
 <article>
 
   <h1>Бронесталь Armstal: виробник, марки, характеристики, стандарти та застосування в Україні</h1>
@@ -418,7 +419,7 @@
         <td>Польща</td>
       </tr>
       <tr>
-        <td><a href="../mars/mars-280-650.md">Mars</a></td>
+        <td><a href="../mars/mars-armor-steel.md">Mars</a></td>
         <td>Industeel, ArcelorMittal</td>
         <td>Франція</td>
       </tr>
@@ -507,7 +508,7 @@
 
   <p>MSK DEFENCE рекомендує бронесталі Mars виробництва Industeel, ArcelorMittal, про що зазначено на офіційній продуктовій сторінці компанії, присвяченій ARMSTAL.</p>
 
-  <p>Детальніше про французьку лінійку бронесталей: <a href="../mars/mars-280-650.md">Бронесталь Mars — виробник, марки та характеристики</a>.</p>
+  <p>Детальніше про французьку лінійку бронесталей: <a href="../mars/mars-armor-steel.md">Бронесталь Mars — виробник, марки та характеристики</a>.</p>
 
   <h2>Різання, згинання та зварювання бронесталей Armstal</h2>
 
@@ -753,7 +754,7 @@
   <h3>Інші міжнародні бренди бронесталей</h3>
 
   <ul>
-    <li><a href="../mars/mars-280-650.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
+    <li><a href="../mars/mars-armor-steel.md">Бронесталь Mars — виробник, марки та характеристики</a>.</li>
     <li><a href="../armox/armox-armor-steel.md">Бронесталь Armox — виробник, марки та характеристики</a>.</li>
     <li><a href="../miilux-protection/miilux-protection.md">Бронесталь Miilux Protection — виробник, марки та характеристики</a>.</li>
     <li><a href="../safe/safe-500.md">Бронесталь Safe 500</a>.</li>
