@@ -676,7 +676,7 @@
   <h3>Інші міжнародні бренди бронесталей</h3>
 
   <ul>
-    <li><a href="../mars/mars-280-650.md">Бронесталь Mars</a>.</li>
+    <li><a href="../mars/mars-armor-steel.md">Бронесталь Mars</a>.</li>
     <li><a href="../mars/mars-280.md">Бронесталь Mars 280</a>.</li>
     <li><a href="../mars/mars-380.md">Бронесталь Mars 380</a>.</li>
     <li><a href="../armox/armox-armor-steel.md">Бронесталь Armox</a>.</li>
