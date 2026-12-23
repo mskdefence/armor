@@ -1,0 +1,16 @@
+{
+  "preserve": ["MSK DEFENCE", "Industeel", "ArcelorMittal", "SSAB", "Ilsenburger Grobblech", "Dillinger", "Miilux Protection", "Miilux Oy", "SIJ Acroni", "Bisalloy", "Armox", "Armstal", "Ramor", "Protac", "Swebor Armor", "SECURE", "DIFENDER", "Mars", "Safe", "HBW", "TDS", "STANAG", "VPAM"],
+  "terms": {
+    "бронесталь": "armor steel",
+    "марка сталі": "steel grade",
+    "твердість": "hardness",
+    "межа плинності": "yield strength",
+    "межа текучості": "yield strength",
+    "ударна в'язкість": "impact toughness",
+    "сертифікат якості матеріалу": "material quality certificate",
+    "технічний даташит": "technical data sheet",
+    "інженерія захисту": "protection engineering",
+    "простежуваність": "traceability",
+    "МСК ДЕФЕНС": "MSK DEFENCE"
+  }
+}
