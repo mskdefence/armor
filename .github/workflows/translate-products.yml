@@ -1,0 +1,103 @@
+name: Translate products (UA to EN)
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Plan only (no API calls or PR)
+        type: boolean
+        default: true
+      limit:
+        description: Number of articles per run (0 = all)
+        type: number
+        default: 5
+      brand:
+        description: Optional directory under products/ (e.g. mars)
+        type: string
+        default: ''
+  push:
+    branches: [main]
+    paths: ['products/**/*.md']
+permissions:
+  contents: read
+concurrency:
+  group: msk-product-translations
+  cancel-in-progress: false
+jobs:
+  translate:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.AUTO_TRANSLATE_PRODUCTS == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Offline tests
+        run: python -m unittest discover -s tests -v
+      - name: Check for existing draft or open translation PR
+        if: github.event_name == 'push' || !inputs.dry_run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          open=$(gh pr list --state open --limit 100 --json headRefName --jq '[.[] | select(.headRefName | startswith("bot/en-translation-"))] | length')
+          if [ "$open" != "0" ]; then
+            echo "::error::Review or close the existing translation PR before starting another."
+            exit 1
+          fi
+      - name: Dry run or translate
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          LIMIT: ${{ github.event_name == 'workflow_dispatch' && inputs.limit || 5 }}
+          DISPATCH_LIMIT: ${{ inputs.limit }}
+          BRAND: ${{ inputs.brand }}
+          EVENT_NAME: ${{ github.event_name }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-6.1-terra' }}
+        run: |
+          set -euo pipefail
+          # Preserve explicit manual input 0; expression truthiness would replace it with 5.
+          if [ "$EVENT_NAME" = workflow_dispatch ] && [ -n "$DISPATCH_LIMIT" ]; then LIMIT="$DISPATCH_LIMIT"; fi
+          args=(--limit "$LIMIT")
+          if [ -n "$BRAND" ]; then args+=(--brand "$BRAND"); fi
+          python scripts/validate_translations.py
+          if [ "$DRY_RUN" = true ]; then
+            python scripts/translate_products.py --dry-run "${args[@]}"
+          else
+            # Plan without credentials before using the API.
+            python scripts/translate_products.py --dry-run "${args[@]}"
+            if [ -z "$OPENAI_API_KEY" ]; then echo "::error::Missing OPENAI_API_KEY secret"; exit 1; fi
+            python -m pip install -r requirements-translation.txt
+            python scripts/translate_products.py "${args[@]}"
+            python scripts/validate_translations.py
+          fi
+      - name: Create draft PR (never merge)
+        if: github.event_name == 'push' || !inputs.dry_run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- products en/products .translation-state.json)" ]; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            echo "::error::main changed during translation. Run again against current main."
+            exit 1
+          fi
+          branch="bot/en-translation-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git switch -c "$branch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- products en/products .translation-state.json
+          git commit -m "Prepare English translations and language links"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --draft \
+            --title "English product translations — manual review required" \
+            --body "Review each translation, technical terminology, factual claims and source links. Automated checks preserve markup and numerical tokens but do not establish technical accuracy. Do not merge until a responsible MSK DEFENCE reviewer has approved. Never auto-merge."
