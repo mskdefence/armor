@@ -1,4 +1,3 @@
-# Armox® 370T Class 1 Armor Steel
 
 <h1>Armox® 370T Class 1: Properties, Specifications and Applications</h1>
 
