@@ -1,309 +1,276 @@
 
-\<h1>Armox® 600T: Properties, Technical Specifications and Applications\</h1>
+<h1>Armox® Advance Armor Steel</h1>
+
+<p><strong>Armox® Advance</strong> is an ultra-hard protection steel manufactured by <a href="https://www.ssab.com/">SSAB</a>. Described by the manufacturer as its toughest appliqué (add-on) protection plate, it is developed for applications where maximum hardness and component weight reduction are essential engineering considerations.</p>
+
+<p>Armox® Advance combines a hardness range of 58–63 HRC with an available thickness range of 4.0–7.9 mm. It is intended for specialized protection applications where the design requires an ultra-hard steel plate with the processing characteristics of steel.</p>
+
+<p>The material belongs to the ultra-high-hardness segment of the <a href="armox-armor-steel.md">Armox® armor steel product family</a>.</p>
 
-\<p>\<strong>Armox® 600T\</strong> is an extra-high-hardness armor steel manufactured by \<strong>SSAB\</strong>. It is designed for protective applications where high resistance to penetration and weight optimization are important engineering considerations.\</p>
+<h2>1. Overview of Armox® Advance</h2>
 
-\<p>Armox® 600T has a nominal hardness of approximately 600 HBW, with a guaranteed hardness range of 570–640 HBW. According to SSAB, the material is used as an add-on protection plate or in applications where weight is critical.\</p>
+<p>Armox® Advance occupies a specialized position in the SSAB Armox® product range. Its principal design characteristics are high hardness, relatively low plate thickness and suitability for add-on protection systems.</p>
 
-\<p>The steel combines high hardness with specified impact toughness and workshop properties. It is supplied in a quenched and tempered (QT) condition and is not intended for further heat treatment.\</p>
+<p>According to SSAB, the material is intended for applications where reducing the weight of protection components is particularly important.</p>
+
+<p>The main characteristics include:</p>
+
+<ul>
+<li>Ultra-high hardness of 58–63 HRC.</li>
+<li>Available thickness range of 4.0–7.9 mm.</li>
+<li>Quenched delivery condition.</li>
+<li>Rockwell hardness testing according to EN ISO 6508-1.</li>
+<li>Ultrasonic testing according to EN 10160, Class E3S3.</li>
+<li>Designed for appliqué (add-on) armor applications.</li>
+<li>Not intended for further heat treatment.</li>
+</ul>
+
+<h2>2. Technical Specifications</h2>
+
+<p>The following table summarizes the principal technical parameters published by SSAB.</p>
+
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Specification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Product name</td>
+<td>Armox® Advance</td>
+</tr>
+<tr>
+<td>Manufacturer</td>
+<td>SSAB</td>
+</tr>
+<tr>
+<td>Thickness range</td>
+<td>4.0–7.9 mm</td>
+</tr>
+<tr>
+<td>Guaranteed hardness</td>
+<td>58–63 HRC</td>
+</tr>
+<tr>
+<td>Typical hardness</td>
+<td>Approximately 60 HRC</td>
+</tr>
+<tr>
+<td>Delivery condition</td>
+<td>Quenched (Q)</td>
+</tr>
+<tr>
+<td>Ultrasonic testing</td>
+<td>EN 10160 Class E3S3</td>
+</tr>
+<tr>
+<td>Thickness tolerances</td>
+<td>-0.0 / +0.6 mm</td>
+</tr>
+<tr>
+<td>Surface quality</td>
+<td>EN 10163-2 Class B, Subclass 3</td>
+</tr>
+</tbody>
+</table>
 
-\<p>Armox® 600T belongs to the \<a href="armox-armor-steel.md">Armox® armor steel product family\</a>.\</p>
-
-\<h2>1. Manufacturer and Product Overview\</h2>
-
-\<p>Armox® 600T is manufactured by \<strong>SSAB\</strong>, a Swedish steel producer specializing in advanced high-strength and protection steels.\</p>
-
-\<p>SSAB describes Armox® 600T as an extra-high-hardness armor steel with very good resistance against penetration. Its product characteristics are intended to support protective solutions where the relationship between protection, material thickness and total weight is particularly important.\</p>
-
-\<p>Key characteristics include:\</p>
-
-\<ul>
-\<li>Guaranteed hardness range of 570–640 HBW.\</li>
-\<li>Nominal hardness of approximately 600 HBW.\</li>
-\<li>High resistance to penetration.\</li>
-\<li>Specified Charpy impact toughness at -40 °C.\</li>
-\<li>Superior workshop properties, according to SSAB.\</li>
-\<li>Potential for add-on protection applications.\</li>
-\<li>Quenched and tempered delivery condition.\</li>
-\</ul>
+<p><em>Note: Technical values should be verified against the current SSAB datasheet and the documentation supplied with the specific material batch.</em></p>
 
-\<p>SSAB highlights the balance between hardness and toughness as an important characteristic for applications involving penetration and blast protection requirements.\</p>
+<h2>3. Mechanical Properties and Testing</h2>
 
-\<p>Armox® 600T is not intended for further heat treatment.\</p>
+<h3>Hardness</h3>
 
-\<p>Manufacturer information: \<a href="[https://www.ssab.com/en/brands-and-products/armox/product-offer/armox-600t](https://www.ssab.com/en/brands-and-products/armox/product-offer/armox-600t)">SSAB – Armox® 600T\</a>.\</p>
+<p>The defining mechanical characteristic of Armox® Advance is its guaranteed hardness range of 58–63 HRC.</p>
 
-\<h2>2. Technical Specifications of Armox® 600T\</h2>
+<p>Hardness testing is performed using the Rockwell method in accordance with EN ISO 6508-1. SSAB specifies testing for each heat-treatment individual.</p>
 
-\<p>The following technical information is based on SSAB's official product page and the Armox® 600T data sheet, reference 197en, dated March 4, 2024.\</p>
+<p>The use of the Rockwell hardness scale is particularly important when comparing Armox® Advance with other products in the Armox® range. Several other grades, including <a href="armox-560t.md">Armox® 560T</a> and <a href="armox-600t.md">Armox® 600T</a>, are specified using the Brinell hardness scale (HBW).</p>
 
-\<h3>2.1. Main Technical Characteristics\</h3>
+<p>HRC and HBW values should not be compared directly without appropriate hardness conversion methods.</p>
 
-\<table> \<thead> \<tr> \<th>Parameter\</th> \<th>Specification\</th> \</tr> \</thead> \<tbody> \<tr> \<td>Manufacturer\</td> \<td>SSAB\</td> \</tr> \<tr> \<td>Product type\</td> \<td>Extra-high-hardness armor steel plate\</td> \</tr> \<tr> \<td>Thickness range\</td> \<td>4.0–20.0 mm\</td> \</tr> \<tr> \<td>Guaranteed hardness\</td> \<td>570–640 HBW\</td> \</tr> \<tr> \<td>Nominal grade designation\</td> \<td>600T\</td> \</tr> \<tr> \<td>Delivery condition\</td> \<td>Quenched and tempered (QT)\</td> \</tr> \<tr> \<td>Further heat treatment\</td> \<td>Not intended\</td> \</tr> \</tbody> \</table>
+<h3>Impact Toughness</h3>
 
-\<h3>2.2. Hardness\</h3>
+<p>SSAB's Armox® product range brochure specifies a typical Charpy V impact toughness value of 13 J at -40°C for Armox® Advance.</p>
 
-\<p>The guaranteed hardness range of Armox® 600T is 570–640 HBW across the specified thickness range of 4.0–20.0 mm.\</p>
+<p>This value is based on transverse testing relative to the rolling direction using a reduced-size 5 × 10 mm Charpy specimen.</p>
 
-\<p>Hardness is an important parameter when evaluating resistance to penetration. However, the actual performance of a protective structure depends on more than the hardness value. Plate thickness, material toughness, projectile characteristics, impact conditions and the design of the complete protective system must also be considered.\</p>
+<p>The specimen dimensions are important when interpreting and comparing impact test results with grades tested using standard 10 × 10 mm specimens.</p>
 
-\<h3>2.3. Impact Properties\</h3>
+<h3>Ultrasonic Testing</h3>
 
-\<p>SSAB specifies the following minimum average impact energy for transverse Charpy V-notch testing:\</p>
+<p>Ultrasonic testing is performed according to EN 10160, Class E3S3, as specified in the manufacturer's product documentation.</p>
 
-\<table>
-\<thead>
-\<tr>
-\<th>Parameter\</th>
-\<th>Specification\</th>
-\</tr>
-\</thead>
-\<tbody>
-\<tr>
-\<td>Test method\</td>
-\<td>Charpy V-notch\</td>
-\</tr>
-\<tr>
-\<td>Specimen dimensions\</td>
-\<td>10 × 10 mm\</td>
-\</tr>
-\<tr>
-\<td>Minimum average impact energy\</td>
-\<td>12 J\</td>
-\</tr>
-\<tr>
-\<td>Test temperature\</td>
-\<td>-40 °C\</td>
-\</tr>
-\<tr>
-\<td>Test direction\</td>
-\<td>Transverse to rolling direction\</td>
-\</tr>
-\<tr>
-\<td>Thickness range\</td>
-\<td>4.0–20.0 mm\</td>
-\</tr>
-\</tbody>
-\</table>
+<h2>4. Chemical Composition</h2>
 
-\<p>The specified impact energy represents the average of three tests. The minimum individual test value must be at least 70% of the specified average.\</p>
+<p>The chemical composition of Armox® Advance is controlled to achieve the material characteristics required for its ultra-high-hardness application range.</p>
 
-\<p>For plate thicknesses below 12 mm, sub-size Charpy V-notch specimens are used. The specified minimum impact energy is adjusted proportionally to the specimen cross-section.\</p>
+<p>The following table presents the maximum chemical composition values specified in SSAB's published ladle analysis:</p>
 
-\<h3>2.4. Chemical Composition\</h3>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Maximum content (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Carbon (C)</td><td>0.48</td></tr>
+<tr><td>Silicon (Si)</td><td>0.70</td></tr>
+<tr><td>Manganese (Mn)</td><td>1.00</td></tr>
+<tr><td>Phosphorus (P)</td><td>0.010</td></tr>
+<tr><td>Sulfur (S)</td><td>0.003</td></tr>
+<tr><td>Chromium (Cr)</td><td>1.50</td></tr>
+<tr><td>Nickel (Ni)</td><td>3.00</td></tr>
+<tr><td>Molybdenum (Mo)</td><td>0.70</td></tr>
+<tr><td>Boron (B)</td><td>0.005</td></tr>
+</tbody>
+</table>
 
-\<p>The following table presents the maximum chemical composition limits according to SSAB's ladle analysis specifications.\</p>
+<p>The steel is grain-refined. The listed values represent maximum limits rather than the actual chemical composition of every production batch.</p>
 
-\<table>
-\<thead>
-\<tr>
-\<th>Element\</th>
-\<th>Maximum content (%)\</th>
-\</tr>
-\</thead>
-\<tbody>
-\<tr>\<td>Carbon (C)\</td>\<td>0.47\</td>\</tr>
-\<tr>\<td>Silicon (Si)\</td>\<td>0.70\</td>\</tr>
-\<tr>\<td>Manganese (Mn)\</td>\<td>1.00\</td>\</tr>
-\<tr>\<td>Phosphorus (P)\</td>\<td>0.010\</td>\</tr>
-\<tr>\<td>Sulfur (S)\</td>\<td>0.003\</td>\</tr>
-\<tr>\<td>Chromium (Cr)\</td>\<td>1.50\</td>\</tr>
-\<tr>\<td>Nickel (Ni)\</td>\<td>3.00\</td>\</tr>
-\<tr>\<td>Molybdenum (Mo)\</td>\<td>0.70\</td>\</tr>
-\<tr>\<td>Boron (B)\</td>\<td>0.005\</td>\</tr>
-\</tbody>
-\</table>
+<p>For verification of the supplied material, the chemical composition should be checked against the corresponding material certificate.</p>
 
-\<p>The steel is grain-refined, and the listed alloying elements are intentional additions.\</p>
+<h2>5. Applications of Armox® Advance</h2>
 
-\<p>These figures represent maximum composition limits, not the exact chemical composition of every plate. Actual values for a specific production batch should be checked in the corresponding material certificate.\</p>
+<p>Armox® Advance is designed primarily for add-on protection systems where high hardness and reduced component weight are important design considerations.</p>
 
-\<h3>2.5. Mechanical Testing and Quality Control\</h3>
+<p>Potential engineering applications include:</p>
 
-\<p>SSAB specifies the following testing procedures for Armox® 600T:\</p>
+<ul>
+<li>Appliqué armor systems.</li>
+<li>Additional protection elements for specialized vehicles.</li>
+<li>Lightweight protection components.</li>
+<li>Protective structures requiring ultra-high-hardness steel.</li>
+<li>Specialized equipment with strict weight limitations.</li>
+</ul>
 
-\<ul>
-\<li>\<strong>Hardness testing:\</strong> Brinell hardness test according to EN ISO 6506-1 on each heat treatment individual.\</li>
-\<li>\<strong>Impact testing:\</strong> Charpy impact test according to EN ISO 148 on each heat and thickness from 6 mm.\</li>
-\<li>\<strong>Ultrasonic testing:\</strong> according to EN 10160 Class E3S3.\</li>
-\</ul>
+<p>The selection of Armox® Advance for a specific application requires an engineering assessment of the complete protection system.</p>
 
-\<p>The published Armox® 600T product information does not provide a separate guaranteed yield strength or tensile strength range. These values should not be assumed from the grade designation or hardness range.\</p>
+<p>Hardness alone does not establish a ballistic protection level. Actual performance depends on plate thickness, component geometry, mounting configuration, threat characteristics and testing conditions.</p>
 
-\<h2>3. Dimensions and Delivery Conditions\</h2>
+<h2>6. Manufacturing and Processing Considerations</h2>
 
-\<p>According to SSAB, Armox® 600T is available in plate thicknesses from 4.0 to 20.0 mm. Other dimensions may be agreed with the manufacturer.\</p>
+<p>Working with Armox® Advance requires careful consideration of its ultra-high hardness and relatively limited thickness range.</p>
 
-\<ul>
-\<li>\<strong>Product form:\</strong> armor steel plate.\</li>
-\<li>\<strong>Thickness range:\</strong> 4.0–20.0 mm.\</li>
-\<li>\<strong>Hardness range:\</strong> 570–640 HBW.\</li>
-\<li>\<strong>Delivery condition:\</strong> quenched and tempered (QT).\</li>
-\<li>\<strong>Further heat treatment:\</strong> not intended.\</li>
-\</ul>
+<p>Manufacturing procedures should be selected according to the manufacturer's recommendations and the requirements of the finished component.</p>
 
-\<h3>Dimensional Tolerances\</h3>
+<h3>Cutting</h3>
 
-\<p>SSAB provides specific dimensional guarantees for Armox® products.\</p>
+<p>Cutting parameters and tooling must be selected with consideration of the material's high hardness and plate thickness. The selected cutting process should maintain the required dimensional accuracy and edge quality.</p>
 
-\<ul>
-\<li>\<strong>Thickness:\</strong> according to Armox® Thickness Guarantees, meeting EN 10029 Class C requirements with narrower tolerances.\</li>
-\<li>\<strong>Length and width:\</strong> according to EN 10029 or SSAB standards by agreement.\</li>
-\<li>\<strong>Shape:\</strong> according to EN 10029.\</li>
-\<li>\<strong>Flatness:\</strong> according to Armox® flatness guarantees, more restrictive than EN 10029 Class N for steel type L.\</li>
-\<li>\<strong>Surface quality:\</strong> according to EN 10163-2 Class B, Subclass 3.\</li>
-\</ul>
+<h3>Welding</h3>
 
-\<p>For plates with mill edges, dimensional tolerances are subject to a special agreement with SSAB.\</p>
+<p>Welding procedures must be evaluated carefully for ultra-high-hardness steel. Joint configuration, heat input, consumables and the requirements of the finished component should be considered before production.</p>
 
-\<h2>4. Main Characteristics of Armox® 600T\</h2>
+<h3>Bending</h3>
 
-\<h3>Extra-High Hardness\</h3>
+<p>Bending feasibility must be assessed according to plate thickness, bending direction, tooling, geometry and the applicable manufacturer recommendations.</p>
 
-\<p>Armox® 600T has a guaranteed hardness range of 570–640 HBW. This places it among the highest-hardness grades in the standard Armox® product range measured on the Brinell scale.\</p>
+<h3>Heat Treatment</h3>
 
-\<p>High hardness is relevant when evaluating resistance to penetration. However, it should always be considered together with toughness, plate thickness and the requirements of the complete protective system.\</p>
+<p>Armox® Advance is not intended for further heat treatment. Additional heating or uncontrolled thermal exposure may affect the material's specified properties.</p>
 
-\<h3>Resistance to Penetration\</h3>
+<h3>Quality Control</h3>
 
-\<p>SSAB identifies very good resistance against penetration as one of the main characteristics of Armox® 600T.\</p>
+<p>For critical protection components, fabrication procedures and finished parts should be subject to appropriate quality control and verification.</p>
 
-\<p>The material is intended for protective applications where penetration resistance is a key design requirement. The actual result depends on the threat, plate configuration, impact conditions and the construction of the finished protective element.\</p>
+<h2>7. Armox® Advance Compared with Other Armox® Grades</h2>
 
-\<h3>Hardness and Toughness Balance\</h3>
+<p>The Armox® product family includes protection steels with different hardness ranges, thickness availability and mechanical characteristics.</p>
 
-\<p>Despite its extra-high hardness, Armox® 600T has a specified Charpy impact requirement of 12 J at -40 °C.\</p>
+<p>Armox® Advance occupies the ultra-high-hardness segment of the range. Its hardness specification of 58–63 HRC distinguishes it from grades specified in HBW and from the other Rockwell-rated product, <a href="armox-620t.md">Armox® 620T</a>.</p>
 
-\<p>SSAB highlights the balance between hardness and toughness as relevant to applications where both penetration and blast protection requirements must be considered.\</p>
+<p>Related grades include:</p>
 
-\<h3>Weight-Critical Applications\</h3>
+<ul>
+<li><a href="armox-370t-class-1.md">Armox® 370T Class 1</a> – armor steel with different hardness ranges depending on plate thickness.</li>
+<li><a href="armox-370t-class-2.md">Armox® 370T Class 2</a> – a grade with a different balance of hardness and toughness.</li>
+<li><a href="armox-440t.md">Armox® 440T</a> – an armor steel grade in the intermediate hardness range.</li>
+<li><a href="armox-500t.md">Armox® 500T</a> – a high-hardness protection steel.</li>
+<li><a href="armox-520t.md">Armox® 520T</a> – a high-hardness grade for protection applications.</li>
+<li><a href="armox-560t.md">Armox® 560T</a> – an extra-high-hardness steel.</li>
+<li><a href="armox-600t.md">Armox® 600T</a> – an extra-high-hardness grade specified in HBW.</li>
+<li><a href="armox-620t.md">Armox® 620T</a> – an ultra-high-hardness grade specified in HRC.</li>
+</ul>
 
-\<p>SSAB specifically identifies applications where weight is critical as one of the intended uses of Armox® 600T. The material is also described as suitable for add-on protection plates.\</p>
+<p>For a complete overview of the product family, see <a href="armox-armor-steel.md">Armox® Armor Steel: Product Range and Technical Overview</a>.</p>
 
-\<p>Engineers can evaluate its properties when developing protective structures with defined mass constraints. Any reduction in thickness or weight must be validated through calculations and appropriate testing.\</p>
+<h2>8. Manufacturer and Technical Documentation</h2>
 
-\<h2>5. Applications of Armox® 600T\</h2>
+<p>Armox® is a protection steel product family manufactured by <a href="https://www.ssab.com/">SSAB</a>, a Swedish steel company specializing in advanced high-strength steels and related materials.</p>
 
-\<p>SSAB identifies add-on protection plates and weight-critical applications as important areas for Armox® 600T.\</p>
+<p>For technical verification and product selection, consult the official manufacturer's resources:</p>
 
-\<h3>Add-On Protection\</h3>
+<ul>
+<li><a href="https://www.ssab.com/en/brands-and-products/armox/product-offer/armox-advance">Official SSAB Armox® Advance product page and datasheet</a>.</li>
+<li><a href="https://www.ssab.com/en/brands-and-products/armox/product-offer">SSAB Armox® product range and datasheets</a>.</li>
+<li><a href="https://www.ssab.com/">SSAB official website</a>.</li>
+</ul>
 
-\<p>Armox® 600T can be evaluated for additional protective elements installed on an existing structure. Material selection should account for the original structure, mounting arrangement, available space, additional mass and required protection performance.\</p>
+<h2>9. Armox® Advance Supply in Ukraine</h2>
 
-\<h3>Armored and Special-Purpose Vehicles\</h3>
+<p><a href="https://www.mskdefence.com/">MSK DEFENCE</a> specializes in armor steel supply and protection engineering solutions in Ukraine.</p>
 
-\<p>The material may be considered for protective components in vehicles where high hardness and weight limitations are important design parameters.\</p>
+<p>When selecting an ultra-high-hardness material such as Armox® Advance, the engineering assessment should consider:</p>
 
-\<p>The engineering assessment should include structural integration, mounting conditions, overall vehicle mass and the required protection level.\</p>
+<ul>
+<li>Project-specific protection requirements.</li>
+<li>Required plate thickness and component geometry.</li>
+<li>Hardness and mechanical properties.</li>
+<li>Impact toughness and testing requirements.</li>
+<li>Weight limitations and structural design.</li>
+<li>Manufacturing and processing conditions.</li>
+<li>Material certificates and technical documentation.</li>
+<li>Ballistic testing and verification requirements.</li>
+</ul>
 
-\<h3>Protective Structures and Specialized Equipment\</h3>
+<p>MSK DEFENCE supports customers with armor steel selection, supply, technical consultation, processing solutions and the organization of ballistic testing.</p>
 
-\<p>Armox® 600T may also be evaluated for specialized protective structures and equipment requiring extra-high hardness and documented impact properties.\</p>
+<p>For information about available materials and engineering support, visit <a href="https://www.mskdefence.com/">MSK DEFENCE</a>.</p>
 
-\<p>The suitability of the grade and thickness must be established according to the requirements of the particular project.\</p>
+<h2>10. Frequently Asked Questions</h2>
 
-\<h2>6. Processing and Fabrication\</h2>
+<h3>What is Armox® Advance?</h3>
 
-\<p>Armox® 600T is supplied in a quenched and tempered condition. Its extra-high hardness requires suitable equipment, tooling and carefully controlled fabrication procedures.\</p>
+<p>Armox® Advance is an ultra-hard protection steel manufactured by SSAB. It is designed as an add-on armor plate for applications where component weight reduction is essential.</p>
 
-\<h3>Cutting\</h3>
+<h3>What is the hardness of Armox® Advance?</h3>
 
-\<p>Cutting parameters should be selected according to plate thickness, cutting technology and the manufacturer's recommendations. Edge quality, thermal effects and dimensional accuracy must be considered during production planning.\</p>
+<p>Its guaranteed hardness range is 58–63 HRC, according to SSAB.</p>
 
-\<h3>Bending\</h3>
+<h3>What thicknesses are available?</h3>
 
-\<p>Bending operations require consideration of material thickness, rolling direction, tooling and the applicable minimum bending radii. The manufacturer's current recommendations should be followed for the selected plate specification.\</p>
+<p>Armox® Advance is available in thicknesses from 4.0 to 7.9 mm.</p>
 
-\<h3>Welding\</h3>
+<h3>What is the difference between Armox® Advance and Armox® 620T?</h3>
 
-\<p>Welding procedures must account for the steel grade, plate thickness, joint configuration and selected welding consumables. Preheating and interpass temperature requirements should be determined using SSAB's processing recommendations.\</p>
+<p>Both products belong to the ultra-high-hardness segment of the Armox® range. Armox® Advance has a hardness range of 58–63 HRC and is available in thicknesses of 4.0–7.9 mm. Armox® 620T has a hardness range of 55–60 HRC and is available in thicknesses of 5.0–15.0 mm.</p>
 
-\<p>Armox® 600T is not intended for further heat treatment. Fabrication procedures should preserve the material's specified properties.\</p>
+<h3>Is Armox® Advance suitable for ballistic protection?</h3>
 
-\<h2>7. Armox® 600T Compared with Other Armox® Grades\</h2>
+<p>Armox® Advance is developed for protection applications. However, the ballistic performance of a finished component must be established through testing under the relevant threat and test conditions.</p>
 
-\<p>Armox® 600T is positioned in the extra-high-hardness segment of the Armox® product range. Its guaranteed hardness range is higher than that of Armox® 560T and Armox® 520T.\</p>
+<h3>Can Armox® Advance be heat-treated again?</h3>
 
-\<p>The following table presents typical values published in SSAB's Armox® product range overview. These are comparative typical values, not guaranteed properties for every plate.\</p>
+<p>No. SSAB specifies that Armox® Advance is not intended for further heat treatment.</p>
 
-\<table> \<thead> \<tr> \<th>Grade\</th> \<th>Thickness range (mm)\</th> \<th>Typical hardness (HBW)\</th> \<th>Typical yield strength (MPa)\</th> \<th>Typical tensile strength (MPa)\</th> \<th>Typical impact toughness at -40 °C (J)\</th> \</tr> \</thead> \<tbody> \<tr> \<td>\<a href="armox-440t.md">Armox® 440T\</a>\</td> \<td>4.0–80.0\</td> \<td>450\</td> \<td>1200\</td> \<td>1425\</td> \<td>75\</td> \</tr> \<tr> \<td>\<a href="armox-500t.md">Armox® 500T\</a>\</td> \<td>3.0–130.0\</td> \<td>515\</td> \<td>1350\</td> \<td>1690\</td> \<td>45\</td> \</tr> \<tr> \<td>\<a href="armox-520t.md">Armox® 520T\</a>\</td> \<td>4.0–12.0\*\</td> \<td>520\</td> \<td>1400\</td> \<td>1725\</td> \<td>40\</td> \</tr> \<tr> \<td>\<a href="armox-560t.md">Armox® 560T\</a>\</td> \<td>4.0–15.0\*\</td> \<td>555\</td> \<td>1545\</td> \<td>1880\</td> \<td>30\</td> \</tr> \<tr> \<td>Armox® 600T\</td> \<td>4.0–20.0\</td> \<td>605\</td> \<td>1540\</td> \<td>2100\</td> \<td>25\</td> \</tr> \<tr> \<td>\<a href="armox-620t.md">Armox® 620T\</a>\</td> \<td>5.0–15.0\</td> \<td>57 HRC\</td> \<td>—\</td> \<td>—\</td> \<td>20\</td> \</tr> \<tr> \<td>\<a href="armox-advance.md">Armox® Advance\</a>\</td> \<td>4.0–7.9\</td> \<td>60 HRC\</td> \<td>—\</td> \<td>—\</td> \<td>13\</td> \</tr> \</tbody> \</table>
+<h3>Who manufactures Armox® Advance?</h3>
 
-\<p>\<em>\*The thickness ranges in the product range overview may differ from the current SSAB product offer. Always verify current dimensions with the manufacturer.\</em>\</p>
+<p>Armox® Advance is manufactured by SSAB, a Swedish steel company.</p>
 
-\<p>The comparison demonstrates that selecting an armor steel grade requires evaluating several parameters rather than relying on hardness alone. Toughness, thickness availability, fabrication requirements and the intended protection system are also important.\</p>
+<h2>Related Articles</h2>
 
-\<h2>8. Ballistic Testing and Technical Documentation\</h2>
+<ul>
+<li><a href="armox-armor-steel.md">Armox® Armor Steel – General Overview</a></li>
+<li><a href="armox-600t.md">Armox® 600T</a></li>
+<li><a href="armox-620t.md">Armox® 620T</a></li>
+<li><a href="armox-560t.md">Armox® 560T</a></li>
+<li><a href="../../comparisons/armox-vs-mars.md">Armox® vs Mars Armor Steel</a></li>
+</ul>
 
-\<p>Hardness and impact properties provide important information for material selection, but they do not independently establish compliance with a particular ballistic protection class.\</p>
+<p><strong>MSK DEFENCE</strong> – Armor Steel Supply and Protection Engineering.</p>
 
-\<p>Ballistic performance must be evaluated according to the applicable testing methodology and the requirements of the complete protective system. Relevant factors include the threat, plate thickness, impact conditions, construction and assembly of the protective structure.\</p>
-
-\<p>Depending on the project, applicable standards and testing frameworks may include:\</p>
-
-\<ul> \<li>STANAG 4569.\</li> \<li>EN 1522 and EN 1523.\</li> \<li>VPAM testing guidelines.\</li> \</ul>
-
-\<p>Testing documentation should identify the tested material, specimen configuration, test methodology and recorded results.\</p>
-
-\<p>Material certificates and ballistic test protocols serve different purposes. A material certificate documents the properties and composition of a production batch, while a test protocol records the results of a specific test.\</p>
-
-\<h2>9. Armox® 600T Supply by MSK DEFENCE\</h2>
-
-\<p>\<strong>MSK DEFENCE\</strong> specializes in armor steel supply and protection engineering. The company works with manufacturers and engineering teams developing armored vehicles, unmanned ground vehicles, CASEVAC platforms, specialized equipment and protective structures.\</p>
-
-\<p>MSK DEFENCE supports material selection and manufacturing processes through:\</p>
-
-\<ul> \<li>Armor steel supply from selected manufacturers.\</li> \<li>Material selection based on project requirements.\</li> \<li>Technical consulting on steel grades and mechanical properties.\</li> \<li>Steel cutting and bending.\</li> \<li>Engineering and manufacturing of protective components.\</li> \<li>Organization of ballistic and explosive testing.\</li> \<li>Technical documentation and documented test results.\</li> \</ul>
-
-\<p>Material selection is based on the intended application, required protection level, engineering calculations, manufacturing conditions and available manufacturer documentation.\</p>
-
-\<p>Learn more about MSK DEFENCE: \<a href="[https://www.mskdefence.com/](https://www.mskdefence.com/)">www\.mskdefence.com\</a>.\</p>
-
-\<h2>10. Frequently Asked Questions About Armox® 600T\</h2>
-
-\<h3>Who manufactures Armox® 600T?\</h3>
-
-\<p>Armox® 600T is manufactured by SSAB, a Swedish steel producer specializing in advanced high-strength and protection steels.\</p>
-
-\<h3>What is the hardness of Armox® 600T?\</h3>
-
-\<p>SSAB guarantees a hardness range of 570–640 HBW.\</p>
-
-\<h3>What thicknesses are available?\</h3>
-
-\<p>Armox® 600T is available in thicknesses from 4.0 to 20.0 mm. Other dimensions may be agreed with SSAB.\</p>
-
-\<h3>What is the impact toughness of Armox® 600T?\</h3>
-
-\<p>SSAB specifies a minimum average Charpy impact energy of 12 J at -40 °C for transverse testing using the specified specimen conditions.\</p>
-
-\<h3>What is Armox® 600T used for?\</h3>
-
-\<p>SSAB identifies add-on protection plates and applications where weight is critical as important uses of the material.\</p>
-
-\<h3>Is Armox® 600T suitable for weight-critical applications?\</h3>
-
-\<p>Yes. SSAB specifically identifies weight-critical applications as one of the intended uses of Armox® 600T. The final design must still meet the required protection and structural criteria.\</p>
-
-\<h3>Can Armox® 600T be welded and bent?\</h3>
-
-\<p>Armox® 600T has workshop properties intended to support fabrication. Cutting, bending and welding procedures must follow the manufacturer's recommendations for the relevant material and process.\</p>
-
-\<h3>Can Armox® 600T undergo additional heat treatment?\</h3>
-
-\<p>No. SSAB states that Armox® 600T is not intended for further heat treatment.\</p>
-
-\<h3>Does Armox® 600T guarantee a specific ballistic protection class?\</h3>
-
-\<p>No. A steel grade and its mechanical properties do not independently establish a ballistic protection classification. The complete protective system must be evaluated using the applicable testing methodology.\</p>
-
-\<h2>11. Official Manufacturer Documentation\</h2>
-
-\<p>For current technical specifications, product availability, processing recommendations and dimensional requirements, refer to SSAB's official documentation.\</p>
-
-\<ul> \<li>\<a href="[https://www.ssab.com/en/brands-and-products/armox/product-offer/armox-600t](https://www.ssab.com/en/brands-and-products/armox/product-offer/armox-600t)">SSAB – Armox® 600T Official Product Page\</a>\</li> \<li>\<a href="[https://www.ssab.com/en/brands-and-products/armox/product-offer](https://www.ssab.com/en/brands-and-products/armox/product-offer)">SSAB – Armox® Product Offer and Datasheets\</a>\</li> \<li>\<a href="[https://www.ssab.com/en/brands-and-products/armox](https://www.ssab.com/en/brands-and-products/armox)">SSAB – Armox® Product Family\</a>\</li> \</ul>
-
-\<hr>
-
-\<p>\<strong>MSK DEFENCE\</strong> – Armor Steel Supply and Protection Engineering.\</p>
-
-\<p>Website: \<a href="[https://www.mskdefence.com/](https://www.mskdefence.com/)">www\.mskdefence.com\</a>\</p>
+<p><a href="https://www.mskdefence.com/">https://www.mskdefence.com/</a></p>
+```
