@@ -1,4 +1,3 @@
-# Armox® Armor Steel: Grades, Properties and Applications
 
 <h1>Armox® Armor Steel: Grades, Properties and Applications</h1>
 
