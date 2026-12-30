@@ -1,5 +1,3 @@
-```html
-<article>
 
 <h1>PROTAC 600 Armour Steel: Properties, Applications and Technical Specifications</h1>
 
